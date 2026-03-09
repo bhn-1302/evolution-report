@@ -9,6 +9,7 @@ import styled from "styled-components";
 const PageContainer = styled.div`
   min-height: 100vh;
   padding: 40px 20px;
+  cursor: default;
 
   @media (max-width: 768px) {
   padding: 20px 15px;
